@@ -1,0 +1,133 @@
+{
+  "film": "zelle",
+  "total": 267.46000000000004,
+  "pad": 1,
+  "timings": [
+    {
+      "id": "s1",
+      "start": 0,
+      "duration": 14.608,
+      "audioStart": 0.38,
+      "audio": 13.608
+    },
+    {
+      "id": "s2",
+      "start": 14.608,
+      "duration": 14.176,
+      "audioStart": 14.988000000000001,
+      "audio": 13.176
+    },
+    {
+      "id": "s3",
+      "start": 28.784,
+      "duration": 13.144,
+      "audioStart": 29.163999999999998,
+      "audio": 12.144
+    },
+    {
+      "id": "s4",
+      "start": 41.928,
+      "duration": 16.288,
+      "audioStart": 42.308,
+      "audio": 15.288
+    },
+    {
+      "id": "s5",
+      "start": 58.215999999999994,
+      "duration": 16.96,
+      "audioStart": 58.596,
+      "audio": 15.96
+    },
+    {
+      "id": "s6",
+      "start": 75.17599999999999,
+      "duration": 15.208,
+      "audioStart": 75.55599999999998,
+      "audio": 14.208
+    },
+    {
+      "id": "s7",
+      "start": 90.38399999999999,
+      "duration": 15.64,
+      "audioStart": 90.76399999999998,
+      "audio": 14.64
+    },
+    {
+      "id": "s8",
+      "start": 106.02399999999999,
+      "duration": 12.76,
+      "audioStart": 106.40399999999998,
+      "audio": 11.76
+    },
+    {
+      "id": "s9",
+      "start": 118.78399999999999,
+      "duration": 16.432000000000002,
+      "audioStart": 119.16399999999999,
+      "audio": 15.432
+    },
+    {
+      "id": "s10",
+      "start": 135.216,
+      "duration": 14.656,
+      "audioStart": 135.596,
+      "audio": 13.656
+    },
+    {
+      "id": "s11",
+      "start": 149.872,
+      "duration": 13.984,
+      "audioStart": 150.252,
+      "audio": 12.984
+    },
+    {
+      "id": "s12",
+      "start": 163.85600000000002,
+      "duration": 15.208,
+      "audioStart": 164.23600000000002,
+      "audio": 14.208
+    },
+    {
+      "id": "s13",
+      "start": 179.06400000000002,
+      "duration": 15.376,
+      "audioStart": 179.44400000000002,
+      "audio": 14.376
+    },
+    {
+      "id": "s14",
+      "start": 194.44000000000003,
+      "duration": 17.8,
+      "audioStart": 194.82000000000002,
+      "audio": 16.8
+    },
+    {
+      "id": "s15",
+      "start": 212.24000000000004,
+      "duration": 15.232,
+      "audioStart": 212.62000000000003,
+      "audio": 14.232
+    },
+    {
+      "id": "s16",
+      "start": 227.47200000000004,
+      "duration": 13.552,
+      "audioStart": 227.85200000000003,
+      "audio": 12.552
+    },
+    {
+      "id": "s17",
+      "start": 241.02400000000003,
+      "duration": 16.936,
+      "audioStart": 241.40400000000002,
+      "audio": 15.936
+    },
+    {
+      "id": "s18",
+      "start": 257.96000000000004,
+      "duration": 9.5,
+      "audioStart": null,
+      "audio": 0
+    }
+  ]
+}

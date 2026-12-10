@@ -1,0 +1,126 @@
+{
+  "film": "nerven",
+  "total": 258.41999999999996,
+  "pad": 1,
+  "timings": [
+    {
+      "id": "s1",
+      "start": 0,
+      "duration": 15.04,
+      "audioStart": 0.38,
+      "audio": 14.04
+    },
+    {
+      "id": "s2",
+      "start": 15.04,
+      "duration": 14.32,
+      "audioStart": 15.42,
+      "audio": 13.32
+    },
+    {
+      "id": "s3",
+      "start": 29.36,
+      "duration": 14.536,
+      "audioStart": 29.74,
+      "audio": 13.536
+    },
+    {
+      "id": "s4",
+      "start": 43.896,
+      "duration": 17.896,
+      "audioStart": 44.276,
+      "audio": 16.896
+    },
+    {
+      "id": "s5",
+      "start": 61.792,
+      "duration": 19.144,
+      "audioStart": 62.172000000000004,
+      "audio": 18.144
+    },
+    {
+      "id": "s6",
+      "start": 80.936,
+      "duration": 16.48,
+      "audioStart": 81.316,
+      "audio": 15.48
+    },
+    {
+      "id": "s7",
+      "start": 97.41600000000001,
+      "duration": 16.336,
+      "audioStart": 97.796,
+      "audio": 15.336
+    },
+    {
+      "id": "s8",
+      "start": 113.75200000000001,
+      "duration": 13.048,
+      "audioStart": 114.132,
+      "audio": 12.048
+    },
+    {
+      "id": "s9",
+      "start": 126.80000000000001,
+      "duration": 15.88,
+      "audioStart": 127.18,
+      "audio": 14.88
+    },
+    {
+      "id": "s10",
+      "start": 142.68,
+      "duration": 15.112,
+      "audioStart": 143.06,
+      "audio": 14.112
+    },
+    {
+      "id": "s11",
+      "start": 157.792,
+      "duration": 16.024,
+      "audioStart": 158.172,
+      "audio": 15.024
+    },
+    {
+      "id": "s12",
+      "start": 173.816,
+      "duration": 13.576,
+      "audioStart": 174.196,
+      "audio": 12.576
+    },
+    {
+      "id": "s13",
+      "start": 187.392,
+      "duration": 18.808,
+      "audioStart": 187.772,
+      "audio": 17.808
+    },
+    {
+      "id": "s14",
+      "start": 206.2,
+      "duration": 15.256,
+      "audioStart": 206.57999999999998,
+      "audio": 14.256
+    },
+    {
+      "id": "s15",
+      "start": 221.456,
+      "duration": 11.896,
+      "audioStart": 221.83599999999998,
+      "audio": 10.896
+    },
+    {
+      "id": "s16",
+      "start": 233.35199999999998,
+      "duration": 15.568,
+      "audioStart": 233.73199999999997,
+      "audio": 14.568
+    },
+    {
+      "id": "s17",
+      "start": 248.92,
+      "duration": 9.5,
+      "audioStart": null,
+      "audio": 0
+    }
+  ]
+}
